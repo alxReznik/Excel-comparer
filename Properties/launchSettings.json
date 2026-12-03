@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Excel comparer": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\alexanderre\\SelfLearning\\ExcelComparerData\\file1.xlsx\" \"C:\\Users\\alexanderre\\SelfLearning\\ExcelComparerData\\file2.xlsx\""
+    }
+  }
+}
